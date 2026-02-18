@@ -1,0 +1,100 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Aurora - Colorado City</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>The Amazing State of Colorado</h1>  
+    </header>  
+      
+    <nav class="main-nav">  
+        <ul>  
+            <li><a href="index.html" class="nav-link">Home</a></li>  
+            <li><a href="denver.html" class="nav-link">Denver</a></li>  
+            <li><a href="colorado-springs.html" class="nav-link">Colorado Springs</a></li>  
+            <li><a href="aurora.html" class="nav-link active">Aurora</a></li>  
+            <li><a href="contact.html" class="nav-link">Contact</a></li>  
+        </ul>  
+    </nav>  
+  
+    <main class="container">  
+        <section class="content-section">  
+            <img src="https://placehold.co/600x400/purple/white?text=Aurora+Skyline" alt="Aurora cityscape with modern buildings" class="city-image absolutely-positioned">  
+              
+            <div class="city-info relatively-positioned">  
+                <h2>Aurora</h2>  
+                <p>The third largest city in Colorado, known for its diversity and rapid growth.</p>  
+                  
+                <table class="city-table">  
+                    <caption>Aurora City Facts</caption>  
+                    <thead>  
+                        <tr>  
+                            <th>Fact</th>  
+                            <th>Details</th>  
+                        </tr>  
+                    </thead>  
+                    <tbody>  
+                        <tr>  
+                            <td>Population</td>  
+                            <td>399,378 (2023)</td>  
+                        </tr>  
+                        <tr>  
+                            <td>Incorporated</td>  
+                            <td>1907</td>  
+                        </tr>  
+                        <tr>  
+                            <td>Region</td>  
+                            <td>Front Range</td>  
+                        </tr>  
+                        <tr>  
+                            <td>Classification</td>  
+                            <td>Urban/Suburban</td>  
+                        </tr>  
+                        <tr>  
+                            <td>Avg Income vs State</td>  
+                            <td>Slightly below state average</td>  
+                        </tr>  
+                    </tbody>  
+                </table>  
+  
+                <h3>Top Attractions (Ordered by Popularity):</h3>  
+                <ol class="ordered-list">  
+                    <li>Stanley Marketplace</li>  
+                    <li>University of Colorado Anschutz Medical Campus</li>  
+                    <li>Aurora Municipal Center</li>  
+                </ol>  
+  
+                <h3>Community Features:</h3>  
+                <ul class="facts-list">  
+                    <li>Highly diverse population</li>  
+                    <li>Buckley Space Force Base</li>  
+                    <li>Strong healthcare sector</li>  
+                </ul>  
+  
+                <p><a href="https://www.auroragov.org/" class="external-link">Aurora Official City Website</a></p>  
+            </div>  
+        </section>  
+  
+        <aside class="sidebar">  
+            <h3>Additional Info</h3>  
+            <p>Aurora is one of the fastest-growing cities in the U.S. with a vibrant multicultural community.</p>  
+        </aside>  
+    </main>  
+  
+    <footer>  
+        <p>&copy; WGU Project - Will Royal</p>  
+    </footer>  
+  
+    <script>  
+        // External link handling  
+        document.querySelectorAll('a[href^="http"]').forEach(link => {  
+            link.setAttribute('target', '_blank');  
+            link.setAttribute('rel', 'noopener noreferrer');  
+        });  
+    </script>  
+</body>  
+</html>

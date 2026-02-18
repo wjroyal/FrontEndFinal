@@ -1,0 +1,56 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Colorado - The Centennial State</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>The Amazing State of Colorado</h1>  
+    </header>  
+      
+    <nav class="main-nav">  
+        <ul>  
+            <li><a href="index.html" class="nav-link active">Home</a></li>  
+            <li><a href="denver.html" class="nav-link">Denver</a></li>  
+            <li><a href="colorado-springs.html" class="nav-link">Colorado Springs</a></li>  
+            <li><a href="aurora.html" class="nav-link">Aurora</a></li>  
+            <li><a href="contact.html" class="nav-link">Contact</a></li>  
+        </ul>  
+    </nav>  
+  
+    <main class="container">  
+        <section id="homepage-hero" class="hero-section"> <!-- ID SELECTOR -->  
+            <img src="https://placehold.co/600x400/blue/white?text=Colorado+Landscape" alt="Beautiful Colorado mountain landscape with snow-capped peaks" class="hero-image">  
+            <div class="hero-text">  
+                <h2>Welcome to Colorado</h2>  
+                <p>The Centennial State offers breathtaking mountains, vibrant cities, and endless outdoor adventures.</p>  
+            </div>  
+        </section>  
+  
+        <aside class="sidebar">  
+            <h3>Quick Facts</h3>  
+            <ul class="facts-list">  
+                <li>Population: 5.8 million</li>  
+                <li>Capital: Denver</li>  
+                <li>Highest Point: Mt. Elbert (14,440 ft)</li>  
+                <li>State Flower: Columbine</li>  
+            </ul>  
+        </aside>  
+    </main>  
+  
+    <footer>  
+        <p>&copy; WGU Project - Will Royal</p>  
+    </footer>  
+  
+    <script>  
+        // External link example  
+        document.querySelectorAll('a[href^="http"]').forEach(link => {  
+            link.setAttribute('target', '_blank');  
+            link.setAttribute('rel', 'noopener noreferrer');  
+        });  
+    </script>  
+</body>  
+</html>

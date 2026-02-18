@@ -1,0 +1,100 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Colorado Springs - Colorado City</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>The Amazing State of Colorado</h1>  
+    </header>  
+      
+    <nav class="main-nav">  
+        <ul>  
+            <li><a href="index.html" class="nav-link">Home</a></li>  
+            <li><a href="denver.html" class="nav-link">Denver</a></li>  
+            <li><a href="colorado-springs.html" class="nav-link active">Colorado Springs</a></li>  
+            <li><a href="aurora.html" class="nav-link">Aurora</a></li>  
+            <li><a href="contact.html" class="nav-link">Contact</a></li>  
+        </ul>  
+    </nav>  
+  
+    <main class="container">  
+        <section class="content-section">  
+            <img src="https://placehold.co/600x400/red/white?text=Colorado+Springs" alt="Colorado Springs with Pikes Peak in background" class="hero-image float-left">  
+  
+            <div class="city-info city-info-relative"> 
+                <h2>Colorado Springs</h2>  
+                <p>Home of the United States Air Force Academy and Pikes Peak.</p>  
+                  
+                <table class="city-table">  
+                    <caption>Colorado Springs City Facts</caption>  
+                    <thead>  
+                        <tr>  
+                            <th>Fact</th>  
+                            <th>Details</th>  
+                        </tr>  
+                    </thead>  
+                    <tbody>  
+                        <tr>  
+                            <td>Population</td>  
+                            <td>491,467 (2023)</td>  
+                        </tr>  
+                        <tr>  
+                            <td>Incorporated</td>  
+                            <td>1871</td>  
+                        </tr>  
+                        <tr>  
+                            <td>Region</td>  
+                            <td>Front Range</td>  
+                        </tr>  
+                        <tr>  
+                            <td>Classification</td>  
+                            <td>Urban</td>  
+                        </tr>  
+                        <tr>  
+                            <td>Avg Income vs State</td>  
+                            <td>5% higher</td>  
+                        </tr>  
+                    </tbody>  
+                </table>  
+  
+                <h3>Top Attractions (Ordered by Popularity):</h3>  
+                <ol class="ordered-list">  
+                    <li>Pikes Peak Highway</li>  
+                    <li>Garden of the Gods</li>  
+                    <li>US Air Force Academy</li>  
+                </ol>  
+  
+                <h3>Local Businesses:</h3>  
+                <ul class="facts-list">  
+                    <li>Focus on tourism and defense</li>  
+                    <li>Strong military presence</li>  
+                    <li>Outdoor recreation industry</li>  
+                </ul>  
+  
+                <p><a href="https://www.visitcos.com/" class="external-link">Visit Colorado Springs Official Site</a></p>  
+            </div>  
+        </section>  
+  
+        <aside class="sidebar">  
+            <h3>Additional Info</h3>  
+            <p>Known as the "Olympic City" due to hosting the U.S. Olympic Training Center.</p>  
+        </aside>  
+    </main>  
+  
+    <footer>  
+        <p>&copy; WGU Project - Will Royal</p>  
+    </footer>  
+  
+    <script>  
+        // External link handling  
+        document.querySelectorAll('a[href^="http"]').forEach(link => {  
+            link.setAttribute('target', '_blank');  
+            link.setAttribute('rel', 'noopener noreferrer');  
+        });  
+    </script>  
+</body>  
+</html>
