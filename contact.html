@@ -1,0 +1,97 @@
+<!DOCTYPE html>  
+<html lang="en">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>The Amazing State of Colorado</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>The Amazing State of Colorado</h1>  
+    </header>  
+      
+    <nav class="main-nav">  
+        <ul>  
+            <li><a href="index.html" class="nav-link">Home</a></li>  
+            <li><a href="denver.html" class="nav-link">Denver</a></li>  
+            <li><a href="colorado-springs.html" class="nav-link">Colorado Springs</a></li>  
+            <li><a href="aurora.html" class="nav-link">Aurora</a></li>  
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>  
+        </ul>  
+    </nav>  
+  
+    <main class="container">  
+        <section class="content-section">  
+            <img src="https://placehold.co/600x400/green/white?text=Contact+Us" alt="Contact us image with Colorado state outline" class="hero-image">  
+              
+            <h2>Contact Us</h2>  
+            <p>Have questions about Colorado? Fill out the form below and we'll get back to you!</p>  
+              
+            <form id="contactForm" class="contact-form">  
+                <div class="form-group">  
+                    <label for="firstName">First Name:</label>  
+                    <input type="text" id="firstName" name="firstName" required>  
+                </div>  
+                  
+                <div class="form-group">  
+                    <label for="lastName">Last Name:</label>  
+                    <input type="text" id="lastName" name="lastName" required>  
+                </div>  
+                  
+                <div class="form-group">  
+                    <label for="email">Email Address:</label>  
+                    <input type="email" id="email" name="email" required>  
+                </div>  
+                  
+                <div class="form-group">  
+                    <label for="confirmEmail">Confirm Email:</label>  
+                    <input type="email" id="confirmEmail" name="confirmEmail" required>  
+                </div>  
+                  
+                <div class="form-group">  
+                    <label for="question">Your Question:</label>  
+                    <textarea id="question" name="question" rows="5" required></textarea>  
+                </div>  
+                  
+                <button type="submit" class="submit-btn">Submit</button>  
+            </form>  
+        </section>  
+  
+        <aside class="sidebar">  
+            <h3>Fun Facts</h3>  
+            <ul class="facts-list">  
+                <li>Colorado has 58 "14ers" (mountains over 14,000 ft)</li>  
+                <li>Denver is exactly one mile above sea level</li>  
+                <li>The state nickname is "Centennial State"</li>  
+            </ul>  
+        </aside>  
+    </main>  
+  
+    <footer>  
+        <p>&copy; WGU Project - Will Royal</p>  
+    </footer>  
+  
+    <script>  
+        // Email validation JavaScript (Requirement E)  
+        document.getElementById('contactForm').addEventListener('submit', function(e) {  
+            const email = document.getElementById('email').value;  
+            const confirmEmail = document.getElementById('confirmEmail').value;  
+              
+            if (email !== confirmEmail) {  
+                e.preventDefault();  
+                alert('Error: Email addresses do not match. Please check and try again.');  
+                return false;  
+            }  
+              
+            alert('Thank you! Your message has been sent successfully.');  
+        });  
+  
+        // External link handling  
+        document.querySelectorAll('a[href^="http"]').forEach(link => {  
+            link.setAttribute('target', '_blank');  
+            link.setAttribute('rel', 'noopener noreferrer');  
+        });  
+    </script>  
+</body>  
+</html>
